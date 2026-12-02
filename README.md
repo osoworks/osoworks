@@ -25,7 +25,7 @@ AWS · Docker · GitHub
 
 ## Selected Projects
 
-### [Hanium](https://github.com/osoworks/2022-hanium)
+### [ISMS-P Certification Support Service](https://github.com/osoworks/2022-hanium)
 ISMS-P Certification Preparation Support Service project, developed as a team project through the Hanium ICT Mentoring program.
 
 ### [WinRecallAnalyzer](https://github.com/osoworks/bob-13-task/tree/main/projects/WinRecallAnalyzer)
