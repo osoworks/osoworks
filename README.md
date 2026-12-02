@@ -28,8 +28,8 @@ AWS · Docker · GitHub
 ### [2022-hanium](https://github.com/osoworks/2022-hanium)
 Team-based software project developed through the Hanium ICT Mentoring program.
 
-### [bob-13-task](https://github.com/osoworks/bob-13-task)
-Hands-on projects in systems, networking, and digital forensics through the KITRI BoB (Best of the Best) program.
+### [WinRecallAnalyzer](https://github.com/osoworks/bob-13-task/tree/main/projects/WinRecallAnalyzer)
+Forensic tool for analyzing Windows Recall and recovering deleted records, developed as a team project in the KITRI BoB (Best of the Best) program.
 
 ## Additional Tools
 
