@@ -26,10 +26,10 @@ AWS · Docker · GitHub
 ## Selected Projects
 
 ### [ISMS-P Certification Support Service](https://github.com/osoworks/2022-hanium)
-ISMS-P Certification Preparation Support Service project, worked as a front-end designer, developed as a team project through the Hanium ICT Mentoring program.
+Team project(@front-end designer) developed through the Hanium ICT Mentoring program to support ISMS-P certification preparation.
 
 ### [WinRecallAnalyzer](https://github.com/osoworks/bob-13-task/tree/main/projects/WinRecallAnalyzer)
-Forensic tool for analyzing Windows Recall and recovering deleted records, worked as a PM, developed as a team project in the KITRI BoB (Best of the Best) program.
+Forensic tool for analyzing Windows Recall and recovering deleted records, developed as a team project(@project manager, PM) in the KITRI BoB (Best of the Best) program 
 
 ## Additional Tools
 
