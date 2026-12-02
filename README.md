@@ -25,7 +25,7 @@ AWS · Docker · GitHub
 
 ## Selected Projects
 
-### [2022-hanium](https://github.com/osoworks/2022-hanium)
+### [Hanium](https://github.com/osoworks/2022-hanium)
 Team-based software project developed through the Hanium ICT Mentoring program.
 
 ### [WinRecallAnalyzer](https://github.com/osoworks/bob-13-task/tree/main/projects/WinRecallAnalyzer)
