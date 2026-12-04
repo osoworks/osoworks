@@ -1,6 +1,6 @@
 # [Junga Kim](https://sites.google.com/sungshin.ac.kr/osoworks/%ED%99%88)
 
-I am interested in practical security research across cloud infrastructure, systems, networks, and software.
+I am interested in practical security research across cloud infrastructure, software and forensics.
 
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=_ipmAswAAAAJ)
